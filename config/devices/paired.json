@@ -1,0 +1,35 @@
+{
+  "4f03ee5bf84774a75a0140e8f3d03fc2eab4283cb3336c147fe2ae44fc2502a1": {
+    "deviceId": "4f03ee5bf84774a75a0140e8f3d03fc2eab4283cb3336c147fe2ae44fc2502a1",
+    "publicKey": "d4ipXlwp9yGOMheLx8RV-AwV81rtUDJZjgxyyRJ8YSY",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "581ec12434c44fc99bd2c89db7866bd4",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1770293368475,
+        "rotatedAtMs": 1770293378632,
+        "lastUsedAtMs": 1773763296082
+      }
+    },
+    "createdAtMs": 1770293368475,
+    "approvedAtMs": 1770293378632,
+    "displayName": "agent"
+  }
+}
